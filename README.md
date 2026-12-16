@@ -323,12 +323,6 @@ Overall Score = (
 
 ## 🧪 Testing
 
-### Backend Testing
-```bash
-cd backend
-pytest tests/
-```
-
 ### Frontend Testing
 ```bash
 cd frontend
@@ -336,18 +330,6 @@ npm test
 ```
 
 ## 📦 Deployment
-
-### Docker Setup
-```bash
-# Build backend image
-docker build -t resume-api ./backend
-
-# Build frontend image
-docker build -t resume-ui ./frontend
-
-# Run with docker-compose
-docker-compose up
-```
 
 ### Production Deployment
 
@@ -366,12 +348,9 @@ vercel --prod
 - Frontend on CloudFront + S3
 - RDS for MySQL database
 
-See [Deployment Guide](./docs/DEPLOYMENT.md) for detailed steps.
-
 ## 🔒 Security
 
 - ✅ Environment variables for sensitive data
-- ✅ HTTPS/TLS encryption
 - ✅ CORS enabled for frontend domain
 - ✅ SQL injection protection (SQLAlchemy)
 - ✅ XSS protection (React escaping)
@@ -388,8 +367,6 @@ Protected endpoints require authentication (to be implemented):
 
 - [Backend README](./backend/README.md) - Backend setup and API docs
 - [Frontend README](./frontend/README.md) - Frontend setup and components
-- [Deployment Guide](./docs/DEPLOYMENT.md) - Production deployment
-- [API Documentation](./docs/API.md) - Complete API reference
 
 ## 🐛 Troubleshooting
 
